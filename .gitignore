@@ -1,0 +1,15 @@
+dist/
+site.tar.gz
+
+node_modules/
+.frontend/
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.wrangler/
+wrangler.toml
+
+node_modules
